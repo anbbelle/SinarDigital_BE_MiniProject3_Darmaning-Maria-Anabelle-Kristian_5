@@ -75,23 +75,23 @@ async function main() {
   await prisma.category.deleteMany();
 
   const electronics = await prisma.category.create({
-    data: { name: 'Electronics', description: 'Electronic devices and gadgets' }
+    data: { name: 'Electronics'}
   });
 
   const fashion = await prisma.category.create({
-    data: { name: 'Fashion', description: 'Clothing and accessories' }
+    data: { name: 'Fashion'}
   });
 
   const sports = await prisma.category.create({
-    data: { name: 'Sports', description: 'Sports equipment and accessories' }
+    data: { name: 'Sports'}
   });
 
   const books = await prisma.category.create({
-    data: { name: 'Books', description: 'Books and publications' }
+    data: { name: 'Books'}
   });
 
   const food = await prisma.category.create({
-    data: { name: 'Food & Beverage', description: 'Food and drink products' }
+    data: { name: 'Food & Beverage'}
   });
 
   console.log('✅ Categories created');
